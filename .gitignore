@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.npm/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+
+# Debug/Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+gemini-error.txt
+
+# Hindsight specific
+test-gemini.js
+backend/test-gemini.js
+backend/gemini-error.txt

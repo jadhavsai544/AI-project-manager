@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: hindsight-ai-manager
+    env: node
+    buildCommand: npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: HINDSIGHT_API_KEY
+        sync: false
